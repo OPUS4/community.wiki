@@ -20,7 +20,7 @@
 | neu |  | SourceEdition |
 |  | Manuscript | Manuscript |
 |  | StudyThesis | StudyThesis | studythesis
-| kapitalisiert | bachelorThesis | BachelorThesis | bacelorthesis
+| kapitalisiert | bachelorThesis | BachelorThesis | bachelorthesis
 | kapitalisiert | masterThesis | MasterThesis | masterthesis
 | kapitalisiert | doctoralThesis | DoctoralThesis | doctoralthesis
 | neu |  | PhDThesis |
