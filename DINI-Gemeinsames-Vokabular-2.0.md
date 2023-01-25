@@ -11,7 +11,7 @@
 | neu |  | Editorial |
 | neu |  | LetterToTheEditor |
 | kapitalisiert | contributionToPeriodical | ContributionToPeriodical |contributiontoperiodical
-|  | PeriodicalPart | PeriodicalPart | periodicalpartt
+|  | PeriodicalPart | PeriodicalPart | periodicalpart
 |  | Periodical | Periodical |periodical
 | kapitalisiert | bookPart | BookPart |bookpart
 | kapitalisiert | book | Book | book
