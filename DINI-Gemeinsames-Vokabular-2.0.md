@@ -1,5 +1,5 @@
 | Status | DINI v1.0 | DINI v2.0 |in OPUS |
-|--------|-----------|-----------|
+|--------|-----------|-----------|-----------|
 | kapitalisiert | preprint | Preprint |preprint
 | kapitalisiert | workingPaper | WorkingPaper |workingpaper
 | kapitalisiert | article | Article | article
@@ -10,42 +10,42 @@
 | neu |  | SoftwarePaper |
 | neu |  | Editorial |
 | neu |  | LetterToTheEditor |
-| kapitalisiert | contributionToPeriodical | ContributionToPeriodical |
-|  | PeriodicalPart | PeriodicalPart |
-|  | Periodical | Periodical |
-| kapitalisiert | bookPart | BookPart |
-| kapitalisiert | book | Book |
+| kapitalisiert | contributionToPeriodical | ContributionToPeriodical |contributiontoperiodical
+|  | PeriodicalPart | PeriodicalPart | periodicalpartt
+|  | Periodical | Periodical |periodical
+| kapitalisiert | bookPart | BookPart |bookpart
+| kapitalisiert | book | Book | book
 | neu |  | Monograph |
 | neu |  | EditedCollection |
 | neu |  | SourceEdition |
 |  | Manuscript | Manuscript |
-|  | StudyThesis | StudyThesis |
-| kapitalisiert | bachelorThesis | BachelorThesis |
-| kapitalisiert | masterThesis | MasterThesis |
-| kapitalisiert | doctoralThesis | DoctoralThesis |
+|  | StudyThesis | StudyThesis | studythesis
+| kapitalisiert | bachelorThesis | BachelorThesis | bacelorthesis
+| kapitalisiert | masterThesis | MasterThesis | masterthesis
+| kapitalisiert | doctoralThesis | DoctoralThesis | doctoralthesis
 | neu |  | PhDThesis |
-| neu |  | Habilitation |
-| kapitalisiert | conferenceObject | ConferenceObject |
-| neu |  | ConferenceProceedings |
-| neu |  | ConferenceSlides |
-| neu |  | ConferencePaper |
-| neu |  | ConferencePoster |
-| neu |  | MeetingAbstract |
-| kapitalisiert | lecture | Lecture |
-| geändert | review | Recension |
-| kapitalisiert | annotation | Annotation |
-| kapitalisiert | patent | Patent, Norm, Standard |
-| kapitalisiert | report | Report |
-|  | MusicalNotation | MusicalNotation |
-|  | Sound | Sound |
-|  | Image | Image |
-|  | MovingImage | MovingImage |
-|  | StillImage | StillImage |
-|  | CourseMaterial | CourseMaterial |
+| neu |  | Habilitation | habilitation
+| kapitalisiert | conferenceObject | ConferenceObject | conferenceobject
+| neu |  | ConferenceProceedings | conferenceproceedings
+| neu |  | ConferenceSlides | conferenceslides
+| neu |  | ConferencePaper | conferencepaper
+| neu |  | ConferencePoster | conferenceposter
+| neu |  | MeetingAbstract | conferenceabstract
+| kapitalisiert | lecture | Lecture | lecture
+| geändert | review | Recension | review
+| kapitalisiert | annotation | Annotation | annotation
+| kapitalisiert | patent | Patent, Norm, Standard | patent
+| kapitalisiert | report | Report | report
+|  | MusicalNotation | MusicalNotation | musicalnotation
+|  | Sound | Sound | sound
+|  | Image | Image | image
+|  | MovingImage | MovingImage | movingimage
+|  | StillImage | StillImage | 
+|  | CourseMaterial | CourseMaterial | coursematerial
 |  | Website | Website |
 |  | Software | Software |
 | korrigiert | Cart**h**ographicMaterial | CartographicMaterial |
 |  | ResearchData | ResearchData |
 | neu |  | PartOfADynamicWebResource |
 | neu |  | DynamicWebResource |
-|  | Other | Other |
+|  | Other | Other | other
