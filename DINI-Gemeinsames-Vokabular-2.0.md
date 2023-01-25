@@ -34,7 +34,7 @@
 | kapitalisiert | lecture | Lecture |
 | geändert | review | Recension |
 | kapitalisiert | annotation | Annotation |
-| kapitalisiert | patent | Patent |
+| kapitalisiert | patent | Patent, Norm, Standard |
 | kapitalisiert | report | Report |
 |  | MusicalNotation | MusicalNotation |
 |  | Sound | Sound |
