@@ -1,8 +1,8 @@
-| Status | DINI v1.0 | DINI v2.0 |
+| Status | DINI v1.0 | DINI v2.0 |in OPUS |
 |--------|-----------|-----------|
-| kapitalisiert | preprint | Preprint |
-| kapitalisiert | workingPaper | WorkingPaper |
-| kapitalisiert | article | Article |
+| kapitalisiert | preprint | Preprint |preprint
+| kapitalisiert | workingPaper | WorkingPaper |workingpaper
+| kapitalisiert | article | Article | article
 | neu |  | ResearchArticle |
 | neu |  | ReviewArticle |
 | neu |  | Corrigendum |
