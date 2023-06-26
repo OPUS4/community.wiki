@@ -46,6 +46,6 @@
 |  | Software | Software | neu | software |  | COMP |   |   |   |
 | korrigiert | Cart**h**ographicMaterial | CartographicMaterial | - |  |   |   |   |   |   |
 |  | ResearchData | ResearchData | neu | researchdata |   |  |   |   |   |
-| neu |  | PartOfADynamicWebResource | neu | partofadynamicwebresource |  | BLOG |   |   |   |
+| neu |  | PartOfADynamicWebResource | neu | dynamicwebresourcepart |  | BLOG |   |   |   |
 | neu |  | DynamicWebResource | neu | dynamicwebresource |   | BLOG |   |   |   |
 |  | Other | Other | vorh. | other | misc | GEN |   |   |   |
