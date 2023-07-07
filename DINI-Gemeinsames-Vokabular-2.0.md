@@ -19,11 +19,11 @@
 | neu |  | Monograph | neu | monograph | book | BOOK | monograph |  |   | book |
 | neu |  | EditedCollection | neu | editedcollection | book | EDBOOK | edited-book |   |   | book |
 | neu |  | SourceEdition | neu | sourceedition  | book | EDBOOK | _n/a_  |   |   | book |
-|  | Manuscript | Manuscript | - |  |   |   |   |   |   |  |
+|  | Manuscript | Manuscript | - | - | - | - | - | - | - | - |
 |  | StudyThesis | StudyThesis | vorh. | studythesis | misc | THES | _n/a_  |   |   | other<sup><a href="#f9">9</a></sup> |
 | kapitalisiert | bachelorThesis | BachelorThesis | vorh. | bachelorthesis | mastersthesis | THES | dissertation _+ degree_, posted-content > dissertation _+ degree_ |   |   | bachelorThesis |
 | kapitalisiert | masterThesis | MasterThesis | vorh. | masterthesis | mastersthesis | THES | dissertation _+ degree_, posted-content > dissertation _+ degree_ |   |   | masterThesis |
-| kapitalisiert | doctoralThesis | DoctoralThesis | - |  |  |  |   |   |   |  |
+| kapitalisiert | doctoralThesis | DoctoralThesis | - | - | - | - | - | - | - | - |
 | neu |  | PhDThesis | vorh. | doctoralthesis | phdthesis | THES | dissertation _+ degree_, posted-content > dissertation _+ degree_ |   |   | doctoralThesis |
 | neu |  | Habilitation | vorh. | habilitation  | phdthesis | THES | dissertation _+ degree_, posted-content > dissertation _+ degree_ |   |   | doctoralThesis |
 | kapitalisiert | conferenceObject | ConferenceObject | vorh. | conferenceobject | inproceedings | CPAPER | proceedings-series, _proceedings_, _proceedings-article_ |   |   | conferenceObject |
@@ -41,11 +41,11 @@
 |  | Sound | Sound | vorh. | sound | misc | SOUND | book-track |   |   | other |
 |  | Image | Image | vorh. | image | misc | ADVS | _n/a_ |   |   | other |
 |  | MovingImage | MovingImage | vorh. | movingimage | misc | VIDEO | _n/a_ |   |   | other |
-|  | StillImage | StillImage | - |  |   |   |   |   |   |  |
+|  | StillImage | StillImage | - | - | - | - | - | - | - | - |
 |  | CourseMaterial | CourseMaterial | vorh. | coursematerial | misc | GEN | _n/a_ |   |   | other<sup><a href="#f9">9</a></sup> |
 |  | Website | Website | neu | website | misc | WEB | _n/a_ |   |   | other |
 |  | Software | Software | neu | software | misc | COMP | _n/a_ |   |   | other |
-| korrigiert | Cart**h**ographicMaterial | CartographicMaterial | - |  |   |   |   |   |   | other |
+| korrigiert | Cart**h**ographicMaterial | CartographicMaterial | - | - | - | - | - | - | - | - |
 |  | ResearchData | ResearchData | neu | researchdata | misc | GEN | _n/a_ |   |   | other |
 | neu |  | PartOfADynamicWebResource | neu | dynamicwebresourcepart | misc | BLOG | _n/a_ |   |   | other |
 | neu |  | DynamicWebResource | neu | dynamicwebresource | misc | BLOG | _n/a_ |   |   | other |
@@ -58,4 +58,3 @@
 <a class="anchor" id="f4">4</a> 4.<br />
 <a class="anchor" id="f5">5</a> 5.<br />
 <a class="anchor" id="f9">9</a> Korrekt wäre eigentlich "report". "report" ist nicht nur der Dokumenttyp für Reports aller Art, sondern eine Sammelkategorie für alle textbasierten Dokumente, die keinem anderen Typ zugeordnet werden können. "other" ist hingegen die Sammelkategorie (nur) für nicht-textuelle Dokumente, die keinem anderen Typ zugeordnet werden können. Da allerdings "other" schon lange als Sammelkategorie auch für die ansonsten nicht-zuordenbaren textuellen Dokumente in OPUS benutzt wird, bietet es sich aus pragmatischen Gründen an, dieses Mapping beizubehalten.<br />
-
