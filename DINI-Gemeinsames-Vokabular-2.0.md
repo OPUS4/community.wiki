@@ -67,55 +67,58 @@
 
 | DINI v2.0 | OPUS | BibTeX<sup>[2.1](#record-and-list)</sup> | RIS<sup>[2.1](#record-and-list)</sup> | DataCite-XML<sup>[2.2](#datacite)</sup> | HTML-Meta-Tags<sup>[2.3](#metatags)</sup> | 
 | --- | --- | --- | --- | --- | --- | 
-| Preprint | preprint | unpublished | INPR |   | journal_paper |
-| WorkingPaper | workingpaper | techreport | RPRT |   | working_paper |
-| Article | article | article | JOUR |   | journal_paper |
-| ResearchArticle | researcharticle | article | JOUR |   | journal_paper |
-| ReviewArticle | reviewarticle  | article | JOUR |   | journal_paper |
-| Corrigendum | corrigendum | article | JOUR |   | journal_paper |
-| DataPaper | datapaper | article | JOUR |   | journal_paper |
-| SoftwarePaper | softwarepaper | article | JOUR |   | journal_paper |
-| Editorial | editorial | article | JOUR |   | journal_paper |
-| LetterToTheEditor | letter | article | JOUR |   | journal_paper |
-| ContributionToPeriodical | contributiontoperiodical | article | MGZN |   | journal_paper |
-| PeriodicalPart | periodicalpart | article | JOUR |   | journal_paper |
-| Periodical | periodical | article | JFULL |   | other |
-| BookPart | bookpart | incollection | CHAP |   | book_part |
-| Book |  book | book | BOOK |   | book |
-| Monograph | monograph | book | BOOK |  | book |
-| EditedCollection | editedcollection | book | EDBOOK |   | book |
-| SourceEdition | sourceedition  | book | EDBOOK |   | book |
-| StudyThesis | studythesis | misc | THES |   | thesis |
-| BachelorThesis | bachelorthesis | mastersthesis | THES |   | thesis |
-| MasterThesis | masterthesis | mastersthesis | THES |   | thesis |
-| PhDThesis | doctoralthesis | phdthesis | THES |   | thesis |
-| Habilitation | habilitation  | phdthesis | THES |   | thesis |
-| ConferenceObject | conferenceobject | inproceedings | CPAPER |   | conference_paper |
-| ConferenceProceedings | conferenceproceedings | proceedings | CONF |   | conference_paper |
-| ConferenceSlides | conferenceslides | inproceedings | SLIDE |   | conference_paper |
-| ConferencePaper | conferencepaper | inproceedings | CPAPER |   | conference_paper |
-| ConferencePoster | conferenceposter | inproceedings | CPAPER |   | conference_paper |
-| MeetingAbstract | conferenceabstract | inproceedings | ABST |   | conference_paper |
-| Lecture | lecture | misc | GEN |   | other |
-| Recension | review | misc | GEN |  | other |
-| Annotation | annotation | misc | LEGAL |   | other |
-| Patent, Norm, Standard | patent | misc | PAT |   | other |
-| Report | report | techreport | RPRT |   | other |
-| MusicalNotation | musicalnotation | misc | MUSIC |   | other |
-| Sound | sound | misc | SOUND |   | other |
-| Image | image | misc | ADVS |   | other |
-| MovingImage | movingimage | misc | VIDEO |   | other |
-| CourseMaterial | coursematerial | misc | GEN |   | other |
-| Website | website | misc | WEB |   | other |
-| Software | software | misc | COMP |   | other |
-| ResearchData | researchdata | misc | GEN |   | other |
-| PartOfADynamicWebResource | dynamicwebresourcepart | misc | BLOG |   | other |
-| DynamicWebResource | dynamicwebresource | misc | BLOG |   | other |
-| Other | other | misc | GEN |   | other |
+| Preprint | preprint | unpublished | INPR | rT<sup>[rT](#resourceType)</sup>: Preprint<br />rTG<sup>[rTG](#resourceTypeGeneral)</sup>: Preprint | journal_paper |
+| WorkingPaper | workingpaper | techreport | RPRT | rT: WorkingPaper<br />rTG: </font> | working_paper |
+| Article | article | article | JOUR | rT: Article<br />rTG: JournalArticle | journal_paper |
+| ResearchArticle | researcharticle | article | JOUR | rT: ResearchArticle<br />rTG: JournalArticle | journal_paper |
+| ReviewArticle | reviewarticle  | article | JOUR | rT: ReviewArticle<br />rTG:JournalArticle | journal_paper |
+| Corrigendum | corrigendum | article | JOUR | rT: Corrigendum<br />rTG: JournalArticle | journal_paper |
+| DataPaper | datapaper | article | JOUR | rT: DataPaper<br />rTG: DataPaper | journal_paper |
+| SoftwarePaper | softwarepaper | article | JOUR | rT: SoftwarePaper<br />rTG: JournalArticle | journal_paper |
+| Editorial | editorial | article | JOUR | rT: Editorial<br />rTG: JournalArticle | journal_paper |
+| LetterToTheEditor | letter | article | JOUR | rT: LetterToTheEditor<br />rTG: JournalArticle | journal_paper |
+| ContributionToPeriodical | contributiontoperiodical | article | MGZN | rT: ContributionToPeriodical<br />rTG: JournalArticle | journal_paper |
+| PeriodicalPart | periodicalpart | article | JOUR | rT: PeriodicalPart<br />rTG: | journal_paper |
+| Periodical | periodical | article | JFULL | rT: Periodical<br />rTG: Journal | other |
+| BookPart | bookpart | incollection | CHAP | rT: BookPart<br />rTG: BookChapter | book_part |
+| Book |  book | book | BOOK | rT: Book<br />rTG: Book | book |
+| Monograph | monograph | book | BOOK | rT: Monograph<br />rTG: Book | book |
+| EditedCollection | editedcollection | book | EDBOOK | rT: EditedCollection<br />rTG: Book | book |
+| SourceEdition | sourceedition  | book | EDBOOK | rT: SourceEdition<br />rTG: Book | book |
+| StudyThesis | studythesis | misc | THES | rT: StudyThesis<br />rTG: | thesis |
+| BachelorThesis | bachelorthesis | mastersthesis | THES | rT: BachelorThesis<br />rTG: | thesis |
+| MasterThesis | masterthesis | mastersthesis | THES | rT: MasterThesis<br />rTG: | thesis |
+| PhDThesis | doctoralthesis | phdthesis | THES | rT: PhDThesis<br />rTG: Dissertation | thesis |
+| Habilitation | habilitation  | phdthesis | THES | rT: Habilitation<br />rTG: Dissertation | thesis |
+| ConferenceObject | conferenceobject | inproceedings | CPAPER | rT: ConferenceObject<br />rTG:  | conference_paper |
+| ConferenceProceedings | conferenceproceedings | proceedings | CONF | rT: ConferenceProceedings<br />rTG: ConferenceProceeding | conference_paper |
+| ConferenceSlides | conferenceslides | inproceedings | SLIDE | rT: ConferenceSlides<br />rTG: | conference_paper |
+| ConferencePaper | conferencepaper | inproceedings | CPAPER | rT: ConferencePaper<br />rTG: ConferencePaper | conference_paper |
+| ConferencePoster | conferenceposter | inproceedings | CPAPER | rT: ConferencePoster<br />rTG: | conference_paper |
+| MeetingAbstract | conferenceabstract | inproceedings | ABST | rT: MeetingAbstract<br />rTG: | conference_paper |
+| Lecture | lecture | misc | GEN | rT: Lecture<br />rTG: | other |
+| Recension | review | misc | GEN | rT: Recension<br />rTG: | other |
+| Annotation | annotation | misc | LEGAL | rT: Annotation<br />rTG: | other |
+| Patent, Norm, Standard | patent | misc | PAT | rT: patent<br />rTG: Standard | other |
+| Report | report | techreport | RPRT | rT: Report<br />rTG: Report | other |
+| MusicalNotation | musicalnotation | misc | MUSIC | rT: MusicalNotation<br />rTG: | other |
+| Sound | sound | misc | SOUND | rT: Sound<br />rTG: Sound | other |
+| Image | image | misc | ADVS | rT: Image<br />rTG: Image | other |
+| MovingImage | movingimage | misc | VIDEO | rT: MovingImage<br />rTG: Audiovisual | other |
+| CourseMaterial | coursematerial | misc | GEN | rT: CourseMaterial<br />rTG: | other |
+| Website | website | misc | WEB | rT: Website<br />rTG: | other |
+| Software | software | misc | COMP | rT: Software<br />rTG: Software | other |
+| ResearchData | researchdata | misc | GEN | rT: ResearchData<br />rTG: Dataset | other |
+| PartOfADynamicWebResource | dynamicwebresourcepart | misc | BLOG | rT: PartOfADynamicWebResource<br />rTG: | other |
+| DynamicWebResource | dynamicwebresource | misc | BLOG | rT: DynamicWebResource<br />rTG: | other |
+| Other | other | misc | GEN | rT: Other<br />rTG: | other |
 
 <a class="anchor" id="record-and-list">2.1</a> Einzeltreffer- und Listenexport aus OPUS 4<br />
-<a class="anchor" id="datacite">2.2</a> Format für die Registrierung von DOIs in DataCite Fabrica<br />
-<a class="anchor" id="metatags">2.3</a> Meta-Tags im HTML-Quellcode der Frontdoor für die Indexierung durch Suchmaschinen
+<a class="anchor" id="datacite">2.2</a> Format für die Registrierung von DOIs in DataCite Fabrica. Der Dokumenttyp wird über das Element "resourceType" unter Angabe des Attributs "resourceTypeGeneral" abgebildet.
+  <br />
+<a class="anchor" id="metatags">2.3</a> Meta-Tags im HTML-Quellcode der Frontdoor für die Indexierung durch Suchmaschinen <br />
+<a class="anchor" id="resourceType">rT</a> resourceType. Bislang hatte DataCite für resourceType die Verwendung der Terme der CASRAI Publications resource type list nahegelegt (vgl. DataCite Metadata Schema v4.3). Dieses Vokabular gibt es nicht mehr. DataCite spricht mit dem DataCite Metadata Schema v4.4 keine Empfehlung für ein konkretes Vokabular mehr aus. In OPUS 4 werden daher nun die Terme des Gemeinsamen Vokabulars als resourceTypes verwendet.<br />
+<a class="anchor" id="resourceTypeGeneral">rTG</a> resoureTypeGeneral. Ein kontrolliertes Vokabular für die Bezeichnung des Dokumenttyps, das von DataCite festgelegt wird. Dieses wurde mit dem DataCite Metadata Schema v4.4 vor allem um klassische Dokumenttypen wie Book oder Journal Report erweitert (vgl. https://wiki.tib.eu/confluence/display/pid/2021/04/14/Erweiterungen+im+DataCite+Metadata+Schema+4.4). Wo zutreffend, wurde der resourceTypeGeneral auf einen der neuen Dokumenttypen umgestellt.
 
 
 ## Mapping OAI-PMH-Formate (Export)
