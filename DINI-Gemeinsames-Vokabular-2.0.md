@@ -44,7 +44,7 @@
 | kapitalisiert | lecture | Lecture | vorh. | lecture |
 | geändert | review | Recension | vorh. | review |
 | kapitalisiert | annotation | Annotation | vorh. | annotation |
-| kapitalisiert | patent | Patent, Norm, Standard |  neu | patent |
+| kapitalisiert | patent | Patent, Norm, Standard |  <!--neu--><sup>[zurückgestellt](#patent)</sup> | <!--patent--> |
 | kapitalisiert | report | Report | vorh. | report |
 |  | MusicalNotation | MusicalNotation | neu | musicalnotation |
 |  | Sound | Sound | vorh. | sound |
@@ -99,7 +99,7 @@
 | Lecture | lecture | misc | GEN | rT: Lecture<br />rTG: Text | other |
 | Recension | review | misc | GEN | rT: Recension<br />rTG: Text | other |
 | Annotation | annotation | misc | LEGAL | rT: Annotation<br />rTG: Text | other |
-| Patent, Norm, Standard | patent | misc | PAT | rT: Patent<br />rTG: Standard | other |
+| Patent, Norm, Standard | <!--patent--><sup>[zurückgestellt](#patent)</sup> | <!--misc--> |<!-- PAT--> | <!--rT: Patent<br />rTG: Standard--> | <!--other--> |
 | Report | report | techreport | RPRT | rT: Report<br />rTG: Report | other |
 | MusicalNotation | musicalnotation | misc | MUSIC | rT: Musical Notation<br />rTG: Other | other |
 | Sound | sound | misc | SOUND | rT: Sound<br />rTG: Sound | other |
@@ -123,55 +123,56 @@
 
 ## Mapping OAI-PMH-Formate (Export)
 
-| DINI v2.0 | OPUS | MARCXML | OpenAIRE v3 (OAI-DC) |
+| DINI v2.0 | OPUS | MARCXML<sup>[3.1](#marc)</sup> | OpenAIRE v3 (OAI-DC) |
 | --- | --- | --- | --- |
-| Preprint | preprint |   | preprint |
-| WorkingPaper | workingpaper |   | workingPaper |
-| Article | article |   | article |
-| ResearchArticle | researcharticle |   | article |
-| ReviewArticle | reviewarticle  |   | article |
-| Corrigendum | corrigendum |   | article |
-| DataPaper | datapaper |   | article |
-| SoftwarePaper | softwarepaper |   | article |
-| Editorial | editorial |   | article |
-| LetterToTheEditor | letter |   | article |
-| ContributionToPeriodical | contributiontoperiodical |   | contributionToPeriodical |
-| PeriodicalPart | periodicalpart |   | other<sup>[3.1](#other)</sup> |
-| Periodical | periodical |   | other<sup>[3.1](#other)</sup> |
-| BookPart | bookpart |   | bookPart |
-| Book |  book |   | book |
-| Monograph | monograph |   | book |
-| EditedCollection | editedcollection |   | book |
-| SourceEdition | sourceedition  |   | book |
-| StudyThesis | studythesis |   | other<sup>[3.1](#other)</a></sup> |
-| BachelorThesis | bachelorthesis |   | bachelorThesis |
-| MasterThesis | masterthesis |   | masterThesis |
-| PhDThesis | doctoralthesis |   | doctoralThesis |
-| Habilitation | habilitation  |   | doctoralThesis |
-| ConferenceObject | conferenceobject |   | conferenceObject |
-| ConferenceProceedings | conferenceproceedings |   | conferenceObject |
-| ConferenceSlides | conferenceslides |   | conferenceObject |
-| ConferencePaper | conferencepaper |   | conferenceObject |
-| ConferencePoster | conferenceposter |   | conferenceObject |
-| MeetingAbstract | conferenceabstract |   | conferenceObject |
-| Lecture | lecture |   | lecture |
-| Recension | review |   | review |
-| Annotation | annotation |   | annotation |
-| Patent, Norm, Standard | patent |   | patent |
-| Report | report |   | report |
-| MusicalNotation | musicalnotation |   | other<sup>[3.1](#other)</sup> |
-| Sound | sound |   | other |
-| Image | image |   | other |
-| MovingImage | movingimage |   | other |
-| CourseMaterial | coursematerial |   | other<sup>[3.1](#other)</sup> |
-| Website | website |   | other |
-| Software | software |   | other |
-| ResearchData | researchdata |   | other |
-| PartOfADynamicWebResource | dynamicwebresourcepart |   | other |
-| DynamicWebResource | dynamicwebresource |   | other |
-| Other | other |   | other |
+| Preprint | preprint | a m | preprint |
+| WorkingPaper | workingpaper | a m | workingPaper |
+| Article | article | a a | article |
+| ResearchArticle | researcharticle | a a | article |
+| ReviewArticle | reviewarticle | a a | article |
+| Corrigendum | corrigendum | a a | article |
+| DataPaper | datapaper | a a | article |
+| SoftwarePaper | softwarepaper | a a | article |
+| Editorial | editorial | a a | article |
+| LetterToTheEditor | letter | a a | article |
+| ContributionToPeriodical | contributiontoperiodical | a a | contributionToPeriodical |
+| PeriodicalPart | periodicalpart | a b | other<sup>[3.2](#other)</sup> |
+| Periodical | periodical | a s | other<sup>[3.2](#other)</sup> |
+| BookPart | bookpart | a a | bookPart |
+| Book |  book | a m | book |
+| Monograph | monograph | a m | book |
+| EditedCollection | editedcollection | a m | book |
+| SourceEdition | sourceedition  | a m | book |
+| StudyThesis | studythesis | a m | other<sup>[3.2](#other)</a></sup> |
+| BachelorThesis | bachelorthesis | a m | bachelorThesis |
+| MasterThesis | masterthesis | a m | masterThesis |
+| PhDThesis | doctoralthesis | a m | doctoralThesis |
+| Habilitation | habilitation  | a m | doctoralThesis |
+| ConferenceObject | conferenceobject | a a | conferenceObject |
+| ConferenceProceedings | conferenceproceedings | a m | conferenceObject |
+| ConferenceSlides | conferenceslides | g m | conferenceObject |
+| ConferencePaper | conferencepaper | a a | conferenceObject |
+| ConferencePoster | conferenceposter | k m | conferenceObject |
+| MeetingAbstract | conferenceabstract | a a | conferenceObject |
+| Lecture | lecture | a m | lecture |
+| Recension | review | a m | review |
+| Annotation | annotation | a m | annotation |
+| Patent, Norm, Standard | <!--patent--><sup>[zurückgestellt](#patent)</sup> | | <!--patent--> |
+| Report | report | a m | report |
+| MusicalNotation | musicalnotation | c m | other<sup>[3.2](#other)</sup> |
+| Sound | sound | l m | other |
+| Image | image | k m | other |
+| MovingImage | movingimage | g m | other |
+| CourseMaterial | coursematerial | a m | other<sup>[3.2](#other)</sup> |
+| Website | website | m i | other |
+| Software | software | m m | other |
+| ResearchData | researchdata | m m | other |
+| PartOfADynamicWebResource | dynamicwebresourcepart | m i | other |
+| DynamicWebResource | dynamicwebresource | m i | other |
+| Other | other | a m | other |
 
-<a class="anchor" id="other">3.1</a> Korrekt wäre eigentlich "report". "report" ist nicht nur der Dokumenttyp für Reports aller Art, sondern eine Sammelkategorie für alle textbasierten Dokumente, die keinem anderen Typ zugeordnet werden können. "other" ist hingegen die Sammelkategorie (nur) für nicht-textuelle Dokumente, die keinem anderen Typ zugeordnet werden können. Da allerdings "other" schon lange als Sammelkategorie auch für die ansonsten nicht-zuordenbaren textuellen Dokumente in OPUS benutzt wird, bietet es sich aus pragmatischen Gründen an, dieses Mapping beizubehalten.
+<a class="anchor" id="marc">3.1</a> Hier dargestellt ist die Codierung an den beiden Leader-Positionen 6 und 7. Zur Bedeutung der Codes s. https://www.loc.gov/marc/bibliographic/bdleader.html. Darüber hinaus wird der DINI-Dokumenttyp im MARC-Feld 655 04 $a ausgegeben.<br />
+<a class="anchor" id="other">3.2</a> Korrekt wäre eigentlich "report". "report" ist nicht nur der Dokumenttyp für Reports aller Art, sondern eine Sammelkategorie für alle textbasierten Dokumente, die keinem anderen Typ zugeordnet werden können. "other" ist hingegen die Sammelkategorie (nur) für nicht-textuelle Dokumente, die keinem anderen Typ zugeordnet werden können. Da allerdings "other" schon lange als Sammelkategorie auch für die ansonsten nicht-zuordenbaren textuellen Dokumente in OPUS benutzt wird, bietet es sich aus pragmatischen Gründen an, dieses Mapping beizubehalten.
 
 
 ## Mapping Importformate
@@ -210,7 +211,7 @@
 | Lecture | lecture |  | _n/a_ |
 | Recension | review |  | peer-review |
 | Annotation | annotation |  | _n/a_ |
-| Patent, Norm, Standard | patent |  | patent |
+| Patent, Norm, Standard | <!--patent--><sup>[zurückgestellt](#patent)</sup> |  | <!--patent--> |
 | Report | report |  | report, report-component, report-series, posted-content > report |
 | MusicalNotation | musicalnotation |  | _n/a_ |
 | Sound | sound |  | book-track |
@@ -226,3 +227,5 @@
 
 <span class="anchor">n/a</span> Es existiert kein konvergierender Dokumenttyp im Quellformat bzw. Quellsystem<br />
 <a class="anchor" id="crossref">4.1</a> Mapping der Crossref-Dokumenttypen beim DOI-basierten Metadaten-Import auf die OPUS 4-Dokumenttypen. Beim Crossref-Dokumenttyp "posted-content" wird zusätzlich der Sub-Dokumenttyp im Feld "subtype" ausgewertet; die Werte des Felds "subtype" stehen in der Tabelle nach dem ">"-Zeichen. Der Crossref-Dokumenttyp "dissertation" dient zur Abbildung aller Hochschulprüfungsarbeiten. Für das granularere Mapping auf die OPUS-Dokumenttypen wird zusätzlich der erste Eintrag im Feld "degree" (degree > 0 > value) herangezogen. Die kursiv dargestellten Crossref-Dokumenttypen werden nur auf den jeweiligen OPUS-Dokumenttyp gemappt, wenn der granularere Dokumenttyp in der jeweiligen OPUS-Instanz nicht verfügbar ist.
+
+<a class="anchor" id="patent">**HINWEIS ZUM DOKUMENTTYP PATENT:**</a> Der Dokumenttyp "Patent" konnte nicht in die OPUS-Version 4.8.1 implementiert werden, weil es zu Konflikten mit den Angaben zu Patenten bei den anderen Dokumenttypen kommt. Diese müssen zunächst gelöst werden, um anschließend das Patent als eigenständigen Dokumenttyp umsetzen zu können.
