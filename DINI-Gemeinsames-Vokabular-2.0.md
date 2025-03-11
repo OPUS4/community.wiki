@@ -179,51 +179,51 @@
 
 | DINI v2.0 | OPUS | BibTeX | Crossref<sup>[4.1](#crossref)</sup> |
 | --- | --- | --- | --- |
-| Preprint | preprint |  | posted-content > preprint |
-| WorkingPaper | workingpaper |  | posted-content > workingpaper |
-| Article | article |  | journal-article |
-| ResearchArticle | researcharticle |  | _n/a_ |
-| ReviewArticle | reviewarticle  |  | _n/a_ |
-| Corrigendum | corrigendum |  | _n/a_ |
-| DataPaper | datapaper |  | _n/a_ |
-| SoftwarePaper | softwarepaper |  | _n/a_ |
-| Editorial | editorial |  | _n/a_ |
-| LetterToTheEditor | letter |  | _n/a_ |
-| ContributionToPeriodical | contributiontoperiodical |  | _n/a_ |
-| PeriodicalPart | periodicalpart |  | journal-issue, journal-volume |
-| Periodical | periodical |  | journal |
-| BookPart | bookpart |  | book-chapter, book-part, book-section |
-| Book |  book |  | book, book-set, reference-book, _edited-book_, _monograph_ |
-| Monograph | monograph |  | monograph |
-| EditedCollection | editedcollection |  | edited-book |
-| SourceEdition | sourceedition  |  | _n/a_  |
-| StudyThesis | studythesis |  | _n/a_  |
-| BachelorThesis | bachelorthesis |  | dissertation _+ degree_, posted-content > dissertation _+ degree_ |
-| MasterThesis | masterthesis |  | dissertation _+ degree_, posted-content > dissertation _+ degree_ |
-| PhDThesis | doctoralthesis |  | dissertation _+ degree_, posted-content > dissertation _+ degree_ |
-| Habilitation | habilitation  |  | dissertation _+ degree_, posted-content > dissertation _+ degree_ |
-| ConferenceObject | conferenceobject |  | proceedings-series, _proceedings_, _proceedings-article_ |
-| ConferenceProceedings | conferenceproceedings |  | proceedings |
-| ConferenceSlides | conferenceslides |  | _n/a_ |
-| ConferencePaper | conferencepaper |  | proceedings-article  |
-| ConferencePoster | conferenceposter |  | _n/a_  |
-| MeetingAbstract | conferenceabstract |  | _n/a_  |
-| Lecture | lecture |  | _n/a_ |
-| Recension | review |  | peer-review |
-| Annotation | annotation |  | _n/a_ |
-| Patent, Norm, Standard | <!--patent--><sup>[zurückgestellt](#patent)</sup> |  | <!--patent--> |
-| Report | report |  | report, report-component, report-series, posted-content > report |
-| MusicalNotation | musicalnotation |  | _n/a_ |
-| Sound | sound |  | book-track |
-| Image | image |  | _n/a_ |
-| MovingImage | movingimage |  | _n/a_ |
-| CourseMaterial | coursematerial |  | _n/a_ |
-| Website | website |  | _n/a_ |
-| Software | software |  | _n/a_ |
-| ResearchData | researchdata |  | _n/a_ |
-| PartOfADynamicWebResource | dynamicwebresourcepart |  | _n/a_ |
-| DynamicWebResource | dynamicwebresource |  | _n/a_ |
-| Other | other |  | book-series, component, database, dataset, grant, posted-content > letter, posted-content > other, reference-entry, other |
+| Preprint | preprint | _n/a_ | posted-content > preprint |
+| WorkingPaper | workingpaper | unpublished | posted-content > workingpaper |
+| Article | article | article | journal-article |
+| ResearchArticle | researcharticle | _n/a_ | _n/a_ |
+| ReviewArticle | reviewarticle  | _n/a_ | _n/a_ |
+| Corrigendum | corrigendum | _n/a_ | _n/a_ |
+| DataPaper | datapaper | _n/a_ | _n/a_ |
+| SoftwarePaper | softwarepaper | _n/a_ | _n/a_ |
+| Editorial | editorial | _n/a_ | _n/a_ |
+| LetterToTheEditor | letter | _n/a_ | _n/a_ |
+| ContributionToPeriodical | contributiontoperiodical | _n/a_ | _n/a_ |
+| PeriodicalPart | periodicalpart | _n/a_ | journal-issue, journal-volume |
+| Periodical | periodical | _n/a_ | journal |
+| BookPart | bookpart | inbook, incollection | book-chapter, book-part, book-section |
+| Book |  book | book, booklet | book, book-set, reference-book, _edited-book_, _monograph_ |
+| Monograph | monograph | _n/a_ | monograph |
+| EditedCollection | editedcollection | _n/a_ | edited-book |
+| SourceEdition | sourceedition  | _n/a_ | _n/a_  |
+| StudyThesis | studythesis | _n/a_ | _n/a_  |
+| BachelorThesis | bachelorthesis | _n/a_ | dissertation _+ degree_, posted-content > dissertation _+ degree_ |
+| MasterThesis | masterthesis | mastersthesis | dissertation _+ degree_, posted-content > dissertation _+ degree_ |
+| PhDThesis | doctoralthesis | phdthesis | dissertation _+ degree_, posted-content > dissertation _+ degree_ |
+| Habilitation | habilitation  | _n/a_ | dissertation _+ degree_, posted-content > dissertation _+ degree_ |
+| ConferenceObject | conferenceobject | conference, inproceedings | proceedings-series, _proceedings_, _proceedings-article_ |
+| ConferenceProceedings | conferenceproceedings | proceedings | proceedings |
+| ConferenceSlides | conferenceslides | _n/a_ | _n/a_ |
+| ConferencePaper | conferencepaper | _n/a_ | proceedings-article  |
+| ConferencePoster | conferenceposter | _n/a_ | _n/a_  |
+| MeetingAbstract | conferenceabstract | _n/a_ | _n/a_  |
+| Lecture | lecture | _n/a_ | _n/a_ |
+| Recension | review | _n/a_ | peer-review |
+| Annotation | annotation | _n/a_ | _n/a_ |
+| Patent, Norm, Standard | <!--patent--><sup>[zurückgestellt](#patent)</sup> | _n/a_ | <!--patent--> |
+| Report | report | manual, techreport | report, report-component, report-series, posted-content > report |
+| MusicalNotation | musicalnotation | _n/a_ | _n/a_ |
+| Sound | sound | _n/a_ | book-track |
+| Image | image | _n/a_ | _n/a_ |
+| MovingImage | movingimage | _n/a_ | _n/a_ |
+| CourseMaterial | coursematerial | _n/a_ | _n/a_ |
+| Website | website | _n/a_ | _n/a_ |
+| Software | software | _n/a_ | _n/a_ |
+| ResearchData | researchdata | _n/a_ | _n/a_ |
+| PartOfADynamicWebResource | dynamicwebresourcepart | _n/a_ | _n/a_ |
+| DynamicWebResource | dynamicwebresource | _n/a_ | _n/a_ |
+| Other | other | misc | book-series, component, database, dataset, grant, posted-content > letter, posted-content > other, reference-entry, other |
 
 <span class="anchor">n/a</span> Es existiert kein konvergierender Dokumenttyp im Quellformat bzw. Quellsystem<br />
 <a class="anchor" id="crossref">4.1</a> Mapping der Crossref-Dokumenttypen beim DOI-basierten Metadaten-Import auf die OPUS 4-Dokumenttypen. Beim Crossref-Dokumenttyp "posted-content" wird zusätzlich der Sub-Dokumenttyp im Feld "subtype" ausgewertet; die Werte des Felds "subtype" stehen in der Tabelle nach dem ">"-Zeichen. Der Crossref-Dokumenttyp "dissertation" dient zur Abbildung aller Hochschulprüfungsarbeiten. Für das granularere Mapping auf die OPUS-Dokumenttypen wird zusätzlich der erste Eintrag im Feld "degree" (degree > 0 > value) herangezogen. Die kursiv dargestellten Crossref-Dokumenttypen werden nur auf den jeweiligen OPUS-Dokumenttyp gemappt, wenn der granularere Dokumenttyp in der jeweiligen OPUS-Instanz nicht verfügbar ist.
