@@ -92,9 +92,9 @@
 | Habilitation | habilitation  | phdthesis | THES | rT: Habilitation<br />rTG: Dissertation | thesis |
 | ConferenceObject | conferenceobject | inproceedings | CPAPER | rT: Conference Object<br />rTG: Text | conference_paper |
 | ConferenceProceedings | conferenceproceedings | proceedings | CONF | rT: Conference Proceedings<br />rTG: ConferenceProceeding | conference_paper |
-| ConferenceSlides | conferenceslides | inproceedings | SLIDE | rT: Conference Slides<br />rTG: Text | conference_paper |
+| ConferenceSlides | conferenceslides | inproceedings | SLIDE | rT: Conference Slides<br />rTG: Presentation | conference_paper |
 | ConferencePaper | conferencepaper | inproceedings | CPAPER | rT: Conference Paper<br />rTG: ConferencePaper | conference_paper |
-| ConferencePoster | conferenceposter | inproceedings | CPAPER | rT: Conference Poster<br />rTG: Text | conference_paper |
+| ConferencePoster | conferenceposter | inproceedings | CPAPER | rT: Conference Poster<br />rTG: Poster | conference_paper |
 | MeetingAbstract | conferenceabstract | inproceedings | ABST | rT: Meeting Abstract<br />rTG: Text | conference_paper |
 | Lecture | lecture | misc | GEN | rT: Lecture<br />rTG: Text | other |
 | Recension | review | misc | GEN | rT: Recension<br />rTG: Text | other |
